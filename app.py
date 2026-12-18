@@ -1,4 +1,3 @@
-%%writefile app_files/app.py
 import json 
 from pathlib import Path
 
