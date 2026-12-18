@@ -18,12 +18,12 @@ The Split is: 607 training, 145 validation, 148 test. The lookalike photo stay i
 We have built three different networks to try to find the best model, here are the results from them.
 | Network | Validation | Test | In the app? |
 |---|---|---|---|
-| Small CNN (baseline) | 69.7% | not run | No |
+| Small CNN (baseline) | 71.7% | not run | No |
 | MobileNetV2, frozen | 86.2% | not run | No |
-**MobileNetV2, fine-tuned**  | **91.0%** | **93.9%** |  **Yes**  |
+**MobileNetV2, fine-tuned**  | **91.7%** | **85.8%** |  **Yes**  |
 | Finder | - | good box in 65.5 % of photos | **Yes** |
 
-With the finder and the classifier together, we will able to get 59.5% of the test photos are fully right.
+With the finder and the classifier together, we will able to get 60.8% of the test photos are fully right.
 Score are from the final network. The app's models were were saved in earilers
 
 ## Tracking 
