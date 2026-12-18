@@ -58,13 +58,12 @@ the_choice = st.selectbox("Or use a phtot that the network has not trained on", 
 the_picture = np.array(Image.open(for_upload or the_choice).convert("RGB"))
 height, width = the_picture.shape[:2]
 
-if st.toogle("et the finder place the box", value = True):
+if st.toggle("Let the finder place the box", value = False):
   start = locate_sign(the_picture)
 elif for_upload:
   start = [width //3, height // 3, width //2, height //2]
 else:
  start = boxes[the_choice.stem]
-
 left, right = st.slider("Left and right edge of the sign", 0, width, (start[0], start[2]))
 top, bottom = st.slider("Top and bottom edge of the sign", 0, height, (start[1], start[3])) 
 if right - left < 5 or bottom - top < 5:
