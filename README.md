@@ -1,5 +1,6 @@
 ## Final-project-Artificial-Neural-Network (Traffic sign reader)
 The final assignment for the artificial neural network by Ted Njoroge and Faizan Rahman
+
 Link to the app: https://final-project-artificial-neural-network-udjpbd8mfflrmvkcvylfdh.streamlit.app/
 
 For our project, we will be building a object detection application that is trainied on US traffic signs in roads using the neural network and deep learning methods
@@ -28,7 +29,7 @@ Score are from the final network. The app's models came from the same runs
 
 ## Tracking 
 The training runs are logged with Mlflow on Dagshub
-
+https://dagshub.com/Tmaster10/Final-project-Artificial-Neural-Network/settings/collaboration
 
 # Files
 - 'Final_project_ANN.ipynb' : the completed notebook
@@ -57,6 +58,6 @@ Recommend to open the notebook in Google Colab with the T4 GPU. Save your own Da
 ## Credits
 **Dataset**: Tiny LISA (Kaggle). Pretrained network: MobileNetV2, trained on ImageNet.
 
-**Acknowledgements**: Lopez-Montiel, U. Orozco-Rosas, M. Sánchez-Adame, K. Picos and O. H. M. Ross, "Evaluation Method of Deep Learning-Based Embedded Systems for Traffic Sign Detection," in IEEE Access, vol. 9, pp. 101217-101238, 2021, doi: 10.1109/ACCESS.2021.309796
+**Acknowledgements**: Lopez-Montiel, U. Orozco-Rosas, M. Sánchez-Adame, K. Picos and O. H. M. Ross, "Evaluation Method of Deep Learning-Based Embedded Systems for Traffic Sign Detection," in IEEE Access, vol. 9, pp. 101217-101238, 2021, doi: 10.1109/ACCESS.2021.3097969
 
 **AI declaration**: AI assistance including Claude and Google Gemini were used in the proceeds in developing this End-to-End model
