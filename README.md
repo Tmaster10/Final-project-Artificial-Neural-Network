@@ -30,7 +30,7 @@ Score are from the final network. The app's models came from the same runs
 
 ## Tracking 
 The training runs are logged with Mlflow on Dagshub
-https://dagshub.com/Tmaster10/Final-project-Artificial-Neural-Network/settings/collaboration
+https://dagshub.com/Tmaster10/Final-project-Artificial-Neural-Network
 
 # Files
 - 'Final_project_ANN.ipynb' : the completed notebook
