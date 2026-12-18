@@ -20,31 +20,31 @@ We have built three different networks to try to find the best model, here are t
 |---|---|---|---|
 | Small CNN (baseline) | 71.7% | not run | No |
 | MobileNetV2, frozen | 86.2% | not run | No |
-**MobileNetV2, fine-tuned**  | **91.7%** | **85.8%** |  **Yes**  |
-| Finder | - | good box in 65.5 % of photos | **Yes** |
+|**MobileNetV2, fine-tuned**  | **91.7%** | **85.8%** |  **Yes**  |
+| Finder | - | good box in 68.2 % of photos | **Yes** |
 
 With the finder and the classifier together, we will able to get 60.8% of the test photos are fully right.
-Score are from the final network. The app's models were were saved in earilers
+Score are from the final network. The app's models came from the same runs
 
 ## Tracking 
 The training runs are logged with Mlflow on Dagshub
-https://dagshub.com/Tmaster10/Final-project-Artificial-Neural-Network/settings
+
 
 # Files
 - 'Final_project_ANN.ipynb' : the completed notebook
 - 'app.py': the Streamlit app
-- 'models/': the two trained model
-- 'examples/': 9 test photos
+- 'app_files/models/': the two trained model
+- 'app_files/examples/': 9 test photos
 - 'requirements.txt': libraries for the app
 - 'requirement-training.txt': libraries for the notebook
 
 ## Run the app (Python 3.13)
-'''bash
+```bash
 git clone https://github.com/Tmaster10/Final-project-Artificial-Neural-Network.git
 cd Final-project-Artificial-Neural-Network
 pip install -r requirements.txt
 streamlit run app.py
-'''
+```
 
 ## Retrain
 Recommend to open the notebook in Google Colab with the T4 GPU. Save your own Dagshub token in Colab's Secrets as 'Dagshub_token' , change the DagsHub user name and repo name to yours, then run all cells.
