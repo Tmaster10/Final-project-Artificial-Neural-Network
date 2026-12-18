@@ -9,7 +9,7 @@ from tensorflow import keras
 
 CROP = 96
 THE_ROWS, THE_COLS = 48, 64
-HERE = Path(__file__).parent
+HERE = Path(__file__).parent / "app_files"
 
 @st.cache_resource
 
