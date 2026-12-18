@@ -65,7 +65,7 @@ elif for_upload:
 else:
  start = boxes[the_choice.stem]
 
-left, right = st.slider("Left and right edge of the sign", 0, width, (start[0], start[2])
+left, right = st.slider("Left and right edge of the sign", 0, width, (start[0], start[2]))
 top, bottom = st.slider("Top and bottom edge of the sign", 0, height, (start[1], start[3])) 
 if right - left < 5 or bottom - top < 5:
   st.warning("Make the box bigger by a bit")
