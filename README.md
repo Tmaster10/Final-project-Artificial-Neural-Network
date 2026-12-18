@@ -1,4 +1,5 @@
 ## Final-project-Artificial-Neural-Network (Traffic sign reader)
+
 The final assignment for the artificial neural network by Ted Njoroge and Faizan Rahman
 
 Link to the app: https://final-project-artificial-neural-network-udjpbd8mfflrmvkcvylfdh.streamlit.app/
