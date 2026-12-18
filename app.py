@@ -43,7 +43,7 @@ def locate_sign(picture):
   xc, yc = (the_col + 0.5) / THE_COLS * w, (the_row + 0.5) / THE_ROWS * h
   wb, hb = the_answer['size'][0] * (w, h)
   wb, hb = max(wb, 8), max(hb, 8)
-  return [int(max(0, xc = wb / 2)), int(max(0, yc - hb /2)),
+  return [int(max(0, xc - wb / 2)), int(max(0, yc - hb /2)),
           int(min(w, xc + wb /2)), int (min(h, yc + hb / 2))]
   
 
