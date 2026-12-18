@@ -31,7 +31,7 @@ The training runs are logged with Mlflow on Dagshub
 https://dagshub.com/Tmaster10/Final-project-Artificial-Neural-Network/settings
 
 # Files
-- 'Final_project_ANN_final_version.ipynb' : the completed notebook
+- 'Final_project_ANN.ipynb' : the completed notebook
 - 'app.py': the Streamlit app
 - 'models/': the two trained model
 - 'examples/': 9 test photos
